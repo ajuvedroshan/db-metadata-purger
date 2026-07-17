@@ -1,2 +1,1 @@
-# stack-cleaner
-A lightweight command-line utility to automatically clean up orphaned metadata, optimize database tables, and purge expired cache/logs to restore server efficiency.
+A high-performance command-line utility designed to optimize databases by safely purging redundant metadata, orphaned rows, and expired system logs to restore server efficiency.
